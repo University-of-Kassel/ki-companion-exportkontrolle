@@ -7,10 +7,10 @@ Dieses Repository enthält Systemprompt, Forschendenprofil, kuratierte Wissensda
 **Dieses Repository ist eine Ausgangsbasis zur Anpassung durch Einrichtungen, kein betriebsfertiges System.** Die Angaben sind bewusst allgemein und neutral gehalten. Lokale Angaben, fachliche Prüfung, Plattform, Modell und Tests ergänzt die jeweilige Einrichtung selbst.
 
 Projekt: [University-of-Kassel/ki-companion-exportkontrolle](https://github.com/University-of-Kassel/ki-companion-exportkontrolle)  
-Vorbereitete Version: **1.0.0**, Bearbeitungsstand: **26.10.2026**.  
+Aktuelle Version: **1.0.1**, Bearbeitungsstand: **23.11.2026**.  
 Rechte: **Universität Kassel**; Entwicklung: **Nina Felgen**. Diese Herkunft bestimmt nicht die lokale Zuständigkeit bei nachnutzenden Einrichtungen.
 
-Die Projektpflege erfolgt im führenden GitLab-Repository; GitHub dient als öffentlicher Spiegel. Der [Veröffentlichungsablauf](docs/publishing.md) beschreibt diese Richtung und den Umgang mit Beiträgen auf GitHub. Dieser Quellenstand belegt noch keine erfolgte Veröffentlichung oder Inbetriebnahme.
+Die Projektpflege erfolgt im führenden GitLab-Repository; GitHub dient als öffentlicher Spiegel. Der [Veröffentlichungsablauf](docs/publishing.md) beschreibt diese Richtung und den Umgang mit Beiträgen auf GitHub. Die Veröffentlichung des Quellstands ist keine Inbetriebnahme bei einer Einrichtung.
 
 ## Zweck und Grenzen
 
@@ -27,6 +27,10 @@ Fachlicher Schwerpunkt: **Deutschland/EU**. Institutionelle Neutralität bedeute
 Der Draft-Status ist eine Publikationsentscheidung, keine erneute fachliche Prüfung. Redaktionelle Änderungen und Dateiversionen sind im [Changelog](CHANGELOG.md) dokumentiert; vorhandene `last_reviewed`-Angaben dürfen nicht als neue Rechtsstandsprüfung dieser Veröffentlichung verstanden werden.
 
 **Quellveröffentlichung und institutionelle Inbetriebnahme sind getrennte Schritte.** Ein `review`-Paket stellt die ausgewählten Entwürfe zum Test bereit. Ein `production`-Paket wird blockiert, solange ausgewählte KFs noch Draft sind. Nur nach eigener dokumentierter Prüfung dürfen Einrichtungen den Status ihrer lokalen Arbeitsfassung anpassen; die öffentliche Vorlage bleibt Draft. Ein erfolgreicher Paketbau oder CI-Lauf ist keine fachliche Freigabe und kein Test der Modellantworten.
+
+## Aktualisierung
+
+Das Projekt wird anlassbezogen aktualisiert, insbesondere nach wesentlichen Rechts- oder Quellenänderungen. Es besteht keine Zusage zu Zeitpunkt, Häufigkeit oder Vollständigkeit von Aktualisierungen. Maßgeblich ist der in den einzelnen Wissensdateien und in KF-99 dokumentierte Prüfstand; zwischen zwei Versionen eingetretene Änderungen sind darin nicht berücksichtigt. Nachnutzende Einrichtungen sind für die Aktualität ihrer eigenen Arbeitsfassung selbst verantwortlich und prüfen zeitkritische Angaben vor der Verwendung anhand der amtlichen Quellen.
 
 ## Einstieg: plattformunabhängige Einrichtung
 

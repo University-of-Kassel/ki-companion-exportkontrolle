@@ -1,8 +1,8 @@
 # Veröffentlichung und Spiegelung
 
-Stand: 26.10.2026 | Dokumentversion 2.0 | Quellstand 1.0.0
+Stand: 23.11.2026 | Dokumentversion 2.1 | Quellstand 1.0.1
 
-Das Projekt wird im führenden GitLab-Repository gepflegt. Das öffentliche Repository [University-of-Kassel/ki-companion-exportkontrolle](https://github.com/University-of-Kassel/ki-companion-exportkontrolle) auf GitHub ist ein Spiegel. Änderungen fließen nur von GitLab nach GitHub. Dieses Dokument beschreibt Vorbereitung, Spiegelung und Release; es belegt keine erfolgte Veröffentlichung. Die Adresse eines nicht öffentlichen GitLab-Repositories wird in öffentlichen Dateien nicht genannt.
+Das Projekt wird im führenden GitLab-Repository gepflegt. Das öffentliche Repository [University-of-Kassel/ki-companion-exportkontrolle](https://github.com/University-of-Kassel/ki-companion-exportkontrolle) auf GitHub ist ein Spiegel. Änderungen fließen nur von GitLab nach GitHub. Dieses Dokument beschreibt Vorbereitung, Spiegelung und Release. Die Adresse eines nicht öffentlichen GitLab-Repositories wird in öffentlichen Dateien nicht genannt.
 
 ## Vor der ersten Spiegelung
 
@@ -31,12 +31,18 @@ Den tatsächlichen Lauf des GitHub-Workflows prüfen; er benötigt keine Modell-
 
 ## Quellrelease
 
-`scripts/package_release.py` nimmt nur Dateien aus `config/public-files.json` auf und erzwingt Draft-Status. Den Release `1.0.0` mit seinen Draft- und Laufzeitgrenzen kennzeichnen. Auch ein stabiler Software- oder Dokumentationsrelease begründet keine Freigabe für fremde Einrichtungen; die öffentlich angebotenen KFs bleiben Drafts zur eigenständigen Prüfung. Tag, `VERSION`, `CITATION.cff` und Changelog gemeinsam aktualisieren; `date-released` erst mit dem tatsächlichen Veröffentlichungsdatum ergänzen.
+`scripts/package_release.py` nimmt nur Dateien aus `config/public-files.json` auf und erzwingt Draft-Status. Jeden Release mit seinen Draft- und Laufzeitgrenzen kennzeichnen. Auch ein stabiler Software- oder Dokumentationsrelease begründet keine Freigabe für fremde Einrichtungen; die öffentlich angebotenen KFs bleiben Drafts zur eigenständigen Prüfung. Tag, `VERSION`, `CITATION.cff` und Changelog gemeinsam aktualisieren; `date-released` erst mit dem tatsächlichen Veröffentlichungsdatum ergänzen.
 
 Quellrelease und institutioneller Produktiv-Deploy bleiben getrennt. Plattform, Basismodell und externe Dienste sind nicht Teil des Quellreleases. Institutionelle Freigabestände nicht in die öffentliche Vorlage zurückübernehmen. Die Publikationsprüfung muss für alle 39 KFs `draft` ausweisen.
 
-## Zeitkritische Punkte vor dem Release
+## Zeitkritische Punkte für Folgereleases
 
-- Offener Prüfpunkt in KF-09d (DSI/Cali Fund) nach dem Ende von COP17/NP-MOP6 am 30.10.2026.
-- Aktualisierung von Anhang I der Verordnung (EU) 2021/821 (Delegierte Verordnung vom 14.09.2026): nach Veröffentlichung im Amtsblatt die betroffenen KFs, insbesondere KF-01, KF-01d und KF-99, prüfen.
-- Die `last_reviewed`-Angaben in den KFs müssen tatsächlichen Prüfungen entsprechen.
+KF-99 führt die dynamischen Themen und ihre Wiedervorlagen. Vor jedem Release insbesondere prüfen:
+
+- ob seit dem letzten Prüfstand ein neuer Änderungsakt zu Anhang I der Verordnung (EU) 2021/821 veröffentlicht wurde (derzeit Delegierte Verordnung (EU) 2026/2288, geltend seit 20.11.2026);
+- den Stand der BIS-Affiliates-Rule, deren Aussetzung bis 10.01.2027 verlängert ist;
+- neue EU-Sanktionspakete, Listungen und FAQ-Stände zu Russland, Belarus und Iran;
+- DSI/Cali-Fund-Entscheidungen im Vorfeld von COP18;
+- ob die `last_reviewed`-Angaben in den KFs tatsächlichen Prüfungen entsprechen.
+
+Mit dem GitHub-Workflow regelmäßig prüfen, ob die verwendeten Actions noch unterstützt werden; Laufzeitwechsel bei GitHub können ältere Action-Versionen unbrauchbar machen.

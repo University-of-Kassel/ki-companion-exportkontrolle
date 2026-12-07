@@ -1,9 +1,9 @@
 ---
 id: "KF-99"
 title: "Aktualitätshinweise Exportkontrolle und Forschungssicherheit"
-version: "1.1-public.1"
+version: "1.1-public.2"
 status: "draft"
-last_reviewed: "2026-10-22"
+last_reviewed: "2026-11-23"
 review_cycle: null
 profiles:
   - "researcher"
@@ -17,6 +17,7 @@ binding: null
 ---
 
 <!-- SPDX-License-Identifier: Apache-2.0; Public adaptation 2026-10-22; source version 1.1; editorial adaptation, not a new legal review. -->
+<!-- Source-status update 2026-11-23: sections 3.1, 3.2, 3.6, new 3.7, section 4 and sources; to be confirmed by the responsible reviewer. -->
 
 # KF-99 – Aktualitätshinweise Exportkontrolle und Forschungssicherheit
 
@@ -51,28 +52,32 @@ Dieses Dokument unterstützt die Knowledge-Pflege dabei,
 6. Lokale Zuständigkeiten und Kontakte dürfen nur aus der verbindlichen lokalen
    Faktenquelle übernommen werden.
 
-## 3. Dokumentierter Prüfstand 22.10.2026
+## 3. Dokumentierter Prüfstand 22.10.2026, gezielt fortgeschrieben am 23.11.2026
+
+Die Abschnitte 3.1, 3.2, 3.6 und 3.7 wurden am 23.11.2026 aktualisiert.
+Die übrigen Abschnitte geben den Stand vom 22.10.2026 wieder.
 
 ### 3.1 EU-Dual-Use-Liste
 
-- Die am 22.10.2026 geltende Fassung von Anhang I der Verordnung (EU) 2021/821
-  beruht auf der Delegierten Verordnung (EU) 2025/2003.
-- Die Delegierte Verordnung (EU) 2026/1405 berichtigt einzelne
-  Sprachfassungen; die deutsche Sprachfassung ist nicht betroffen.
-- Die Europäische Kommission hat am 14.09.2026 eine weitere jährliche
-  Aktualisierung angenommen.
-- Diese 2026-Aktualisierung tritt erst nach Abschluss der üblichen
-  zweimonatigen Prüfungsfrist und Veröffentlichung im Amtsblatt in Kraft.
-- Bis zu dieser Veröffentlichung darf sie nicht als geltende
-  Klassifikationsgrundlage verwendet werden.
+- Seit dem 20.11.2026 beruht Anhang I der Verordnung (EU) 2021/821 auf der
+  Delegierten Verordnung (EU) 2026/2288 vom 14.09.2026, veröffentlicht im
+  Amtsblatt am 19.11.2026. Sie ersetzt Anhang I vollständig.
+- Die zuvor geltende Fassung nach der Delegierten Verordnung (EU) 2025/2003
+  ist nur noch für ältere Vorgänge maßgeblich.
+- Die Delegierte Verordnung (EU) 2026/1405 berichtigte einzelne
+  Sprachfassungen; die deutsche Sprachfassung war nicht betroffen.
+- Inhaltlich betroffen sind unter anderem Halbleiterfertigung und -prüfung,
+  fortgeschrittene integrierte Schaltungen sowie Rechner und Baugruppen mit
+  solchen Schaltungen.
 
 Betroffene Knowledge Files:
-KF-01, KF-01d, KF-01b, KF-02, technische Szenarien und KF-98.
+KF-01, KF-01d und KF-98 wurden am 23.11.2026 nachgezogen.
 
-Folgeprüfung:
-Nach Veröffentlichung im Amtsblatt die neue Verordnungsnummer, das
-Inkrafttretensdatum, die Change Note und betroffene technische Beispiele
-nachziehen.
+Abgleich am 23.11.2026:
+Eckdaten und Eintragsnummern gegen die deutsche Sprachfassung im Amtsblatt
+geprüft. KF-01b, KF-02 und die technischen Szenarien enthalten keine
+listenspezifischen Parameter und blieben unverändert; KF-01d und KF-03h
+wurden um die einschlägigen Nummern ergänzt.
 
 ### 3.2 Russland, Belarus und Ukraine
 
@@ -80,7 +85,11 @@ nachziehen.
   wurden am 30.09.2026 aktualisiert.
 - Am selben Tag wurden auch die gebietsbezogenen FAQ zu Donezk, Cherson,
   Luhansk und Saporischschja aktualisiert.
-- Im Oktober 2026 kamen weitere Listungen hinzu.
+- Im Oktober 2026 kamen weitere Listungen hinzu; am 16.11.2026 folgten
+  weitere Maßnahmen, unter anderem gegen russische Banken und
+  Finanzinstitute sowie Akteure im Öl- und Energiesektor.
+- Das zuletzt als Paket bezeichnete Maßnahmenbündel ist das 21. Paket
+  vom 23.07.2026.
 - Wegen der hohen Änderungsfrequenz dürfen statische Zusammenfassungen keine
   abschließende Rechtsprüfung ersetzen.
 
@@ -133,13 +142,33 @@ KF-07c, KF-07e, KF-07f und KF-98.
 - Der klassische Anwendungsbereich des Nagoya-Protokolls und der
   Verordnung (EU) Nr. 511/2014 ist von dem multilateralen Mechanismus für
   digitale Sequenzinformationen – DSI – einschließlich Cali Fund zu unterscheiden.
-- COP17 und NP-MOP6 finden vom 19. bis 30.10.2026 statt.
-- Fragen der praktischen Umsetzung des DSI-Mechanismus und des Cali Fund
-  sind am 22.10.2026 noch Gegenstand laufender Beratungen.
-- KF-09d ist nach Abschluss der Konferenz erneut zu prüfen.
+- COP17 und NP-MOP6 fanden vom 19. bis 30.10.2026 in Jerewan statt.
+- Zum Cali Fund wurden vor allem organisatorische Schritte beschlossen,
+  darunter ein Lenkungsausschuss; wesentliche Entscheidungen wurden auf
+  COP18 vertagt. Der Fonds ist nach Berichten weiterhin kaum gefüllt.
+- KF-09d wurde am 23.11.2026 entsprechend angepasst. Die Beschlusstexte
+  sind nach ihrer Veröffentlichung auf der CBD-Seite abzugleichen.
 
 Betroffene Knowledge Files:
 KF-09d, KF-15 und KF-98.
+
+### 3.7 USA: BIS-Affiliates-Rule
+
+- Die BIS-Affiliates-Rule erstreckt Beschränkungen der Entity List und der
+  MEU-Liste auf Einrichtungen, die zu mindestens 50 % von gelisteten
+  Einrichtungen gehalten werden.
+- Die Regel ist seit 10.11.2025 ausgesetzt; die Aussetzung wurde im
+  November 2026 bis 10.01.2027 verlängert.
+- Der Bot wendet die Regel nicht selbst an. Bei Hinweisen auf
+  Beteiligungsverhältnisse zu gelisteten Einrichtungen wird der Punkt als
+  offene Klärung für die zuständige Stelle benannt.
+
+Betroffene Knowledge Files:
+KF-03f, KF-03h und KF-98.
+
+Folgeprüfung:
+Vor dem 10.01.2027 prüfen, ob die Aussetzung verlängert, die Regel
+aufgehoben oder wieder angewendet wird.
 
 ## 4. Anlassbezogene Aktualisierung
 
@@ -152,7 +181,8 @@ Eine sofortige Prüfung ist insbesondere erforderlich bei:
 - neuen deutschen, europäischen oder internationalen Empfehlungen
   zur Forschungssicherheit;
 - Änderungen der lokalen Verfahren und Zuständigkeiten;
-- Abschluss von COP17/NP-MOP6 und neuen DSI/Cali-Fund-Entscheidungen;
+- neuen DSI/Cali-Fund-Entscheidungen, spätestens im Vorfeld von COP18;
+- Ablauf der Aussetzung der BIS-Affiliates-Rule am 10.01.2027;
 - schwerwiegenden Fehlantworten in Evaluation oder Nutzerfeedback.
 
 ## 5. Mindestdokumentation jeder Aktualisierung
@@ -171,6 +201,7 @@ Zu dokumentieren sind:
 ## 6. Quellen für den Prüfstand
 
 - Europäische Kommission, 2026 Update of the EU Control List: https://policy.trade.ec.europa.eu/news/2026-update-eu-control-list-dual-use-items-2026-09-14_en
+- EUR-Lex, Delegierte Verordnung (EU) 2026/2288: https://eur-lex.europa.eu/eli/reg_del/2026/2288/oj/deu
 - EUR-Lex, Delegierte Verordnung (EU) 2025/2003: https://eur-lex.europa.eu/eli/reg_del/2025/2003/oj/deu
 - EUR-Lex, Delegierte Verordnung (EU) 2026/1405: https://eur-lex.europa.eu/eli/reg_del/2026/1405/oj/deu
 - Europäische Kommission, konsolidierte Russland-/Belarus-FAQ: https://finance.ec.europa.eu/publications/consolidated-version_en
@@ -181,3 +212,6 @@ Zu dokumentieren sind:
 - DFG, Resilienz von Forschungsdateninfrastrukturen: https://www.dfg.de/de/aktuelles/neuigkeiten-themen/pressemitteilungen/2026/pressemitteilung-nr-09
 - CBD, COP17/NP-MOP6: https://www.cbd.int/conferences/2026
 - CBD, Multilateral Mechanism and Cali Fund: https://www.cbd.int/califund
+- Rat der EU, Zeitleiste der Russland-Sanktionen: https://www.consilium.europa.eu/en/policies/sanctions-against-russia/timeline-packages-sanctions-since-february-2022/
+- Federal Register, Aussetzung der BIS-Affiliates-Rule: https://www.federalregister.gov/d/2025-19846
+- Federal Register, Verlängerung der Aussetzung: https://www.federalregister.gov/d/2026-22793

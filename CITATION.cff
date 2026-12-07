@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "Bitte zitieren Sie die verwendete Release-Version oder den Commit."
 type: software
 title: "KI-Companion Exportkontrolle"
-version: "1.0.0"
+version: "1.0.1"
+date-released: "2026-11-26"
 license: Apache-2.0
 repository-code: "https://github.com/University-of-Kassel/ki-companion-exportkontrolle"
 url: "https://github.com/University-of-Kassel/ki-companion-exportkontrolle"

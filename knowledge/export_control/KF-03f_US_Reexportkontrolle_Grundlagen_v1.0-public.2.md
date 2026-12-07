@@ -1,7 +1,7 @@
 ---
 id: "KF-03f"
 title: "US-(Re-)Exportkontrollrecht: Grundlagen"
-version: "1.0-public.1"
+version: "1.0-public.2"
 status: "draft"
 last_reviewed: "2026-07-02"
 review_cycle: null
@@ -17,6 +17,7 @@ binding: "Orientierung und Fallstrukturierung; keine Rechtsberatung, keine absch
 ---
 
 <!-- SPDX-License-Identifier: Apache-2.0; Public adaptation 2026-10-22; source version 1.0; editorial adaptation, not a new legal review. -->
+<!-- Content addition 2026-11-23: section 3.14 BIS Affiliates Rule status; last_reviewed retained; to be confirmed by the responsible reviewer. -->
 
 # KF-03f – US-(Re-)Exportkontrollrecht: Grundlagen
 
@@ -387,11 +388,18 @@ Wichtige US-Listen/Instrumente:
 
 **Bot-Regel:** Der Bot darf auf die Existenz dieser Listen hinweisen, aber keine aktuelle Listenprüfung behaupten, wenn keine angebundene, aktuelle Listenprüfung erfolgt.
 
+**Mehrheitlich gehaltene Tochtergesellschaften (BIS-Affiliates-Rule):** Eine am 30.09.2025 im Federal Register veröffentlichte BIS-Regel (Interim Final Rule, 90 FR 47201) erstreckt Beschränkungen der Entity List und der MEU-Liste auf Einrichtungen, die zu mindestens 50 % direkt oder indirekt von gelisteten Einrichtungen gehalten werden, auch wenn sie selbst nicht gelistet sind. Die Regel ist seit 10.11.2025 ausgesetzt; die Aussetzung wurde im November 2026 bis 10.01.2027 verlängert (Stand 23.11.2026). Danach ist der Stand gesondert zu prüfen.
+
+**Bot-Regel:** Die Regel nicht selbst anwenden und keine Aussage zu ihrer aktuellen Geltung treffen, die über den dokumentierten Stand hinausgeht. Bei Hinweisen auf Konzern- oder Beteiligungsbeziehungen zu gelisteten Einrichtungen die Eigentums- und Kontrollverhältnisse als offene Klärung benennen und an die zuständige Stelle verweisen. Eine fehlende eigene Listung eines Partners schließt US-Listenrisiken nicht aus.
+
 **Quellen:**
 
 - BIS Consolidated Screening List: https://www.bis.gov/node/18530
 - OFAC Sanctions List Service: https://ofac.treasury.gov/sanctions-list-service
 - BIS Entity List FAQs: https://www.bis.gov/media/documents/entity-list-faqs.pdf
+- Federal Register, Affiliates-Rule (Interim Final Rule): https://www.federalregister.gov/d/2025-19001
+- Federal Register, Aussetzung der Affiliates-Rule: https://www.federalregister.gov/d/2025-19846
+- Federal Register, Verlängerung der Aussetzung: https://www.federalregister.gov/d/2026-22793
 
 ---
 
