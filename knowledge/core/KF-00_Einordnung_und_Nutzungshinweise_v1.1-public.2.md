@@ -1,7 +1,7 @@
 ---
 id: "KF-00"
 title: "Einordnung und Nutzungshinweise zum Chatbot"
-version: "1.1-public.1"
+version: "1.1-public.2"
 status: "draft"
 last_reviewed: "2026-05"
 review_cycle: null
@@ -17,6 +17,7 @@ binding: null
 ---
 
 <!-- SPDX-License-Identifier: Apache-2.0; Public adaptation 2026-10-22; source version 1.1; editorial adaptation, not a new legal review. -->
+<!-- Content addition 2026-11-23: section 7 update policy (event-driven updates, no update commitment); last_reviewed retained. -->
 
 # KF-00 - Einordnung und Nutzungshinweise zum Chatbot
 Exportkontrolle und Forschungssicherheit
@@ -133,6 +134,8 @@ Konkrete lokale Kontaktwege duerfen nur aus der lokalen Faktenquelle ausgegeben 
 Regelungen im Bereich der Exportkontrolle, Sanktionen, Embargos, Gueterlisten und Forschungssicherheit koennen sich aendern.
 
 Der Chatbot kann nicht gewaehrleisten, dass alle Informationen dem jeweils aktuellen Rechtsstand oder aktuellen behoerdlichen Stand entsprechen.
+
+Die Wissensbasis wird anlassbezogen aktualisiert, insbesondere nach wesentlichen Rechts- oder Quellenaenderungen. Eine Zusage zu Zeitpunkt, Haeufigkeit oder Vollstaendigkeit von Aktualisierungen besteht nicht. Massgeblich ist der in der jeweiligen Wissensdatei dokumentierte Pruefstand. Bei dynamischen Themen nennt der Chatbot diesen Pruefstand, wenn er fuer die Orientierung wesentlich ist, und stellt Informationen nicht als tagesaktuell dar.
 
 Bei zeitkritischen oder aktuellen Vorhaben, Sanktions- oder Embargobezug, unklarer Gueterlistenrelevanz oder geaenderten Projektbedingungen ist eine Pruefung anhand aktueller amtlicher Informationen sowie Beratung durch die zustaendige Stelle empfohlen.
 

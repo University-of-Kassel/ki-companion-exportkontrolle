@@ -1,9 +1,9 @@
 ---
 id: "KF-01"
 title: "Rechtsgrundlagen Exportkontrolle – Normativer Kern"
-version: "1.4-public.1"
+version: "1.4-public.2"
 status: "draft"
-last_reviewed: "2026-10-22"
+last_reviewed: "2026-11-23"
 review_cycle: null
 profiles:
   - "researcher"
@@ -16,6 +16,7 @@ binding: null
 ---
 
 <!-- SPDX-License-Identifier: Apache-2.0; Public adaptation 2026-10-22; source version 1.4; editorial adaptation, not a new legal review. -->
+<!-- Source-status update 2026-11-23: section 4 and references updated to Delegated Regulation (EU) 2026/2288; dates and Articles 1-2 checked against the German OJ text; to be confirmed by the responsible reviewer. -->
 
 # Rechtsgrundlagen Exportkontrolle – Normativer Kern
 
@@ -211,26 +212,31 @@ des Chatbots die aktuelle Bezeichnung zu verwenden:
 
 **Anhang I der Verordnung (EU) 2021/821 in der jeweils geltenden Fassung**
 
-### Prüfstand 22.10.2026
+### Prüfstand 23.11.2026
 
-Die am 22.10.2026 geltende Fassung von Anhang I beruht auf der
-Delegierten Verordnung (EU) 2025/2003, die am 14.11.2025
-im Amtsblatt veröffentlicht wurde und am Folgetag in Kraft trat.
-Die Delegierte Verordnung (EU) 2026/1405 berichtigt einzelne
+Seit dem 20.11.2026 beruht Anhang I auf der Delegierten Verordnung
+(EU) 2026/2288 vom 14.09.2026. Sie wurde am 19.11.2026 im Amtsblatt
+veröffentlicht, trat am Folgetag in Kraft und ersetzt Anhang I der
+Verordnung (EU) 2021/821 vollständig. Die bis zum 19.11.2026 geltende
+Fassung nach der Delegierten Verordnung (EU) 2025/2003 ist nur noch für
+die Beurteilung älterer Vorgänge heranzuziehen.
+
+Die Delegierte Verordnung (EU) 2026/1405 berichtigte einzelne
 Sprachfassungen der Verordnung (EU) 2021/821; die deutsche
-Sprachfassung ist von dieser Berichtigung nicht betroffen.
+Sprachfassung war von dieser Berichtigung nicht betroffen.
 
-Die Europäische Kommission hat am 14.09.2026 eine weitere jährliche
-Aktualisierung als Delegierten Rechtsakt angenommen. Diese Aktualisierung
-tritt erst nach Abschluss der üblichen zweimonatigen Prüfungsfrist und
-ihrer Veröffentlichung im Amtsblatt in Kraft. Solange diese
-Veröffentlichung nicht erfolgt ist, darf die 2026 angenommene Aktualisierung nicht als
-geltende Klassifikationsgrundlage verwendet werden.
+Die Neufassung enthält unter anderem neue oder geänderte Kontrollen für
+Halbleiterfertigungs- und -prüfanlagen, fortgeschrittene integrierte
+Schaltungen und Rechner beziehungsweise Baugruppen mit solchen
+Schaltungen, additive Fertigung für energetische Materialien sowie
+weitere Werkstoff-, Sensor- und Triebwerkstechnologien. Ob ein konkreter
+Gegenstand erfasst ist, ergibt sich ausschließlich aus dem vollständigen
+Listentext mit seinen Parametern, Anmerkungen und Ausnahmen.
 
 Vor jeder konkreten Prüfung ist deshalb zu kontrollieren:
 
 - welche Fassung von Anhang I am Prüfungstag in Kraft ist;
-- ob der 2026 angenommene Rechtsakt inzwischen im Amtsblatt veröffentlicht wurde;
+- ob ein Vorgang vor oder nach dem 20.11.2026 zu beurteilen ist;
 - ob spätere Berichtigungen oder Änderungsakte vorliegen.
 
 Historische Bezüge auf die aufgehobene Verordnung (EG) Nr. 428/2009
@@ -413,7 +419,8 @@ Diese internen Bezeichnungen werden im Forschendenbot nicht ausgegeben.
 ## 11. Offizielle Referenzen und Aktualitätsquellen
 
 - Verordnung (EU) 2021/821: https://eur-lex.europa.eu/eli/reg/2021/821/oj/deu
-- Delegierte Verordnung (EU) 2025/2003: https://eur-lex.europa.eu/eli/reg_del/2025/2003/oj/deu
+- Delegierte Verordnung (EU) 2026/2288 (geltender Anhang I seit 20.11.2026): https://eur-lex.europa.eu/eli/reg_del/2026/2288/oj/deu
+- Delegierte Verordnung (EU) 2025/2003 (vorherige Fassung): https://eur-lex.europa.eu/eli/reg_del/2025/2003/oj/deu
 - Delegierte Verordnung (EU) 2026/1405 zur Berichtigung einzelner Sprachfassungen: https://eur-lex.europa.eu/eli/reg_del/2026/1405/oj/deu
 - Europäische Kommission, 2026 Update of the EU Control List: https://policy.trade.ec.europa.eu/news/2026-update-eu-control-list-dual-use-items-2026-09-14_en
 - BAFA, Güterlisten: https://www.bafa.de/DE/Aussenwirtschaft/Ausfuhrkontrolle/Gueterlisten/gueterlisten_node.html

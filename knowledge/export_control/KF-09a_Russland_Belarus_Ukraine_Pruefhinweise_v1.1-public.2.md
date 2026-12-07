@@ -1,9 +1,9 @@
 ---
 id: "KF-09a"
 title: "Russland, Belarus und Ukraine – Embargo- und Sanktionsprüfung"
-version: "1.1-public.1"
+version: "1.1-public.2"
 status: "draft"
-last_reviewed: "2026-10-22"
+last_reviewed: "2026-11-23"
 review_cycle: "monthly"
 profiles:
   - "researcher"
@@ -16,6 +16,7 @@ binding: null
 ---
 
 <!-- SPDX-License-Identifier: Apache-2.0; Public adaptation 2026-10-22; source version 1.1; editorial adaptation, not a new legal review. -->
+<!-- Source-status update 2026-11-23: Russia sources: 21st package, listings 16.11.2026; to be confirmed by the responsible reviewer. -->
 
 # Russland, Belarus und Ukraine – Prüfhinweise
 
@@ -34,9 +35,9 @@ Nationalität allein ist kein ausreichendes Entscheidungskriterium.
 
 ## Aktueller Quellenstand
 
-Prüfstand dieser Entwurfsfassung: 22.10.2026.
+Prüfstand dieser Entwurfsfassung: 22.10.2026, Quellenstand fortgeschrieben am 23.11.2026.
 
-Die EU-Regelungen wurden 2026 erneut erweitert. Die konsolidierten Kommissions-FAQ zu Russland und Belarus sowie die gebietsbezogenen FAQ wurden zuletzt am 30.09.2026 aktualisiert. Zusätzlich wurden im Oktober 2026 weitere Listungen beschlossen. Diese Datei enthält deshalb bewusst keine abschließende statische Liste von Verboten oder gelisteten Personen. Maßgeblich bleiben die jeweils geltenden Rechtsakte und amtlichen FAQ.
+Die EU-Regelungen wurden 2026 erneut erweitert, zuletzt als Paket mit dem 21. Sanktionspaket vom 23.07.2026. Die konsolidierten Kommissions-FAQ zu Russland und Belarus sowie die gebietsbezogenen FAQ waren am 22.10.2026 zuletzt am 30.09.2026 aktualisiert; ihr aktueller Stand ist vor Verwendung zu prüfen. Zusätzlich wurden am 12.10.2026 und am 16.11.2026 weitere Listungen beschlossen, im November unter anderem gegen russische Banken und Finanzinstitute sowie Akteure im Energiesektor. Diese Datei enthält deshalb bewusst keine abschließende statische Liste von Verboten oder gelisteten Personen. Maßgeblich bleiben die jeweils geltenden Rechtsakte und amtlichen FAQ.
 
 ## Typische Hochschulvorgänge
 
@@ -141,6 +142,7 @@ Organisatorische Maßnahmen können ein rechtliches Verbot nicht aufheben.
 - BAFA, Belarus: https://www.bafa.de/DE/Aussenwirtschaft/Ausfuhrkontrolle/Embargos/Belarus/belarus_node.html
 - Europäische Kommission, Russland-/Belarus-Sanktionen: https://finance.ec.europa.eu/eu-and-world/sanctions-restrictive-measures/sanctions-adopted-following-russias-military-aggression-against-ukraine_en
 - Europäische Kommission, konsolidierte FAQ, Stand 30.09.2026: https://finance.ec.europa.eu/publications/consolidated-version_en
+- Rat der EU, Zeitleiste der Russland-Sanktionen (Einstieg für neuere Maßnahmen): https://www.consilium.europa.eu/en/policies/sanctions-against-russia/timeline-packages-sanctions-since-february-2022/
 - Rat der EU, zusätzliche Listungen vom 12.10.2026: https://www.consilium.europa.eu/en/press/press-releases/2026/10/12/russia-s-war-of-aggression-against-ukraine-eu-agrees-largest-ever-package-of-listings-targeting-almost-1600-individuals-and-entities-in-russia-s-military-industrial-complex/
 - Europäische Kommission, FAQ zu Donezk, Cherson, Luhansk und Saporischschja, Stand 30.09.2026: https://finance.ec.europa.eu/publications/donetsk-kherson-luhansk-and-zaporizhzhia-oblasts_en
 - EUR-Lex, Verordnung (EU) Nr. 833/2014: https://eur-lex.europa.eu/eli/reg/2014/833/oj/deu

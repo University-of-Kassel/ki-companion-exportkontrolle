@@ -1,9 +1,9 @@
 ---
 id: "KF-09d"
 title: "Nagoya-Protokoll, ABS und digitale Sequenzinformationen – Erstprüfung"
-version: "1.1-public.1"
+version: "1.1-public.2"
 status: "draft"
-last_reviewed: "2026-10-22"
+last_reviewed: "2026-11-23"
 review_cycle: "annual"
 profiles:
   - "researcher"
@@ -16,6 +16,7 @@ binding: null
 ---
 
 <!-- SPDX-License-Identifier: Apache-2.0; Public adaptation 2026-10-22; source version 1.1; editorial adaptation, not a new legal review. -->
+<!-- Source-status update 2026-11-23: DSI/Cali Fund status after COP17; to be confirmed by the responsible reviewer. -->
 
 # Nagoya-Protokoll, ABS und digitale Sequenzinformationen – Erstprüfung
 
@@ -119,11 +120,11 @@ DSI wird im CBD-Prozess als Arbeits- und Sammelbegriff für digitale Sequenzinfo
 - Welche Einrichtung oder Unternehmensgruppe nutzt die DSI und erzielt gegebenenfalls monetäre Vorteile?
 - Gelten vertragliche, nationale oder sektorspezifische Benefit-Sharing-Pflichten?
 
-### Prüfstand 22.10.2026
+### Prüfstand 23.11.2026
 
-COP17 und die sechste Tagung der Vertragsparteien des Nagoya-Protokolls (NP-MOP 6) finden vom 19. bis 30.10.2026 statt. Fragen zur praktischen Umsetzung des multilateralen DSI-Mechanismus und des Cali Fund sind dort Gegenstand laufender Beratungen. Deshalb ist diese DSI-Passage nach dem 30.10.2026 erneut zu prüfen.
+COP17 und die sechste Tagung der Vertragsparteien des Nagoya-Protokolls (NP-MOP 6) fanden vom 19. bis 30.10.2026 statt. Zum multilateralen DSI-Mechanismus und zum Cali Fund wurden dort vor allem organisatorische Schritte beschlossen, darunter ein Lenkungsausschuss. Wesentliche Entscheidungen zur weiteren Ausgestaltung wurden auf COP18 vertagt. Die grundlegenden Regeln aus den Beschlüssen von COP16 gelten fort; eine neue, unmittelbar an Hochschulen gerichtete Pflicht ist daraus nicht abzuleiten.
 
-Nicht jedes akademische Sequenzierungs- oder Datenbankprojekt löst automatisch eine Zahlungspflicht zum Cali Fund aus. Die konkrete Akteursgruppe, Nutzung, wirtschaftliche Verwertung und die nach COP17 geltenden Modalitäten müssen geprüft werden.
+Die Beiträge zum Cali Fund richten sich nach den CBD-Beschlüssen in erster Linie an kommerzielle Nutzende von DSI. Nicht jedes akademische Sequenzierungs- oder Datenbankprojekt löst deshalb automatisch eine Zahlungspflicht aus. Die konkrete Akteursgruppe, Nutzung, wirtschaftliche Verwertung und die jeweils geltenden Modalitäten müssen geprüft werden, insbesondere bei Ausgründungen, Lizenzierung oder Industriekooperationen.
 
 ## Bot-Antwort
 
@@ -142,5 +143,5 @@ Nicht jedes akademische Sequenzierungs- oder Datenbankprojekt löst automatisch 
 - EU-Leitfaden zum Anwendungsbereich: https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:52021XC0112%2802%29
 - ABS Clearing-House: https://absch.cbd.int/
 - CBD, Multilateral Mechanism and Cali Fund: https://www.cbd.int/califund
-- CBD, COP17/NP-MOP6, 19.–30.10.2026: https://www.cbd.int/conferences/2026
+- CBD, COP17/NP-MOP6, 19.–30.10.2026, Beschlüsse: https://www.cbd.int/conferences/2026
 - ABS Clearing-House, „New Pathways towards Sharing Benefits from the Use of DSI“: https://absch.cbd.int/en/database/VLR/ABSCH-VLR-SCBD-299460-1

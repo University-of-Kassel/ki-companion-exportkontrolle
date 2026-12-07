@@ -1,9 +1,9 @@
 ---
 id: "KF-98"
 title: "Weiterführende Informationen und Anlaufstellen"
-version: "1.6-public.2"
+version: "1.6-public.3"
 status: "draft"
-last_reviewed: "2026-10-22"
+last_reviewed: "2026-11-23"
 review_cycle: null
 profiles:
   - "researcher"
@@ -18,6 +18,7 @@ binding: null
 
 <!-- SPDX-License-Identifier: Apache-2.0; Public adaptation 2026-10-22; source version 1.6; editorial adaptation, not a new legal review. -->
 <!-- Editorial revision 2026-10-26: researcher-role, response-rule or source-register consistency; no new legal review; last_reviewed retained. -->
+<!-- Source-status update 2026-11-23: Dual-use Annex I (2026/2288), COP17/Cali Fund, Russia listings 16.11.2026, BIS Affiliates Rule; to be confirmed by the responsible reviewer. -->
 
 # KF-98 – Weiterführende Informationen und Anlaufstellen
 
@@ -267,17 +268,30 @@ Priorität: Sehr hoch.
 
 ---
 
-## EUR-Lex – Delegierte Verordnung (EU) 2025/2003
+## EUR-Lex – Delegierte Verordnung (EU) 2026/2288
 
-https://eur-lex.europa.eu/eli/reg_del/2025/2003/oj/deu
+https://eur-lex.europa.eu/eli/reg_del/2026/2288/oj/deu
 
 Verwendung:
-Am 22.10.2026 geltende Ersetzung von Anhang I der Verordnung (EU) 2021/821.
+Seit 20.11.2026 geltende Ersetzung von Anhang I der Verordnung (EU) 2021/821
+(angenommen am 14.09.2026, Amtsblatt vom 19.11.2026).
 
 Hinweis:
 Vor jeder Klassifikation ist zu prüfen, ob inzwischen ein neuerer Änderungsakt in Kraft getreten ist.
 
 Priorität: Sehr hoch als Rechtsquelle.
+
+---
+
+## EUR-Lex – Delegierte Verordnung (EU) 2025/2003
+
+https://eur-lex.europa.eu/eli/reg_del/2025/2003/oj/deu
+
+Verwendung:
+Bis 19.11.2026 geltende Fassung von Anhang I der Verordnung (EU) 2021/821;
+nur noch für die Beurteilung älterer Vorgänge.
+
+Priorität: Mittel; historische Rechtsquelle.
 
 ---
 
@@ -291,8 +305,8 @@ wirksam seit 21.09.2026.
 
 Hinweis:
 Die deutsche Sprachfassung ist nach dem Rechtsakt nicht betroffen.
-Die Berichtigung ersetzt nicht die noch ausstehende jährliche
-Aktualisierung der EU-Dual-Use-Liste 2026.
+Anhang I wurde inzwischen durch die Delegierte Verordnung (EU) 2026/2288
+insgesamt neu gefasst.
 
 Priorität: Hoch für die Dokumentation des geltenden Rechtsstands.
 
@@ -306,9 +320,9 @@ Verwendung:
 Amtliche Information zur am 14.09.2026 angenommenen jährlichen Aktualisierung und zur Change Note.
 
 Hinweis:
-Die Aktualisierung tritt erst nach Abschluss der üblichen zweimonatigen Prüfungsfrist und Veröffentlichung im Amtsblatt in Kraft. Am 22.10.2026 ist sie deshalb noch nicht als geltende Klassifikationsgrundlage zu verwenden.
+Die Aktualisierung wurde als Delegierte Verordnung (EU) 2026/2288 am 19.11.2026 im Amtsblatt veröffentlicht und gilt seit 20.11.2026. Rechtsgrundlage ist der Rechtsakt im Amtsblatt, nicht die Pressemitteilung.
 
-Priorität: Sehr hoch für Aktualitätsmonitoring; erst nach Veröffentlichung im Amtsblatt Rechtsgrundlage.
+Priorität: Hoch für Change Note und Überblick über die Änderungen.
 
 ---
 
@@ -1012,12 +1026,12 @@ Priorität: Sehr hoch bei DSI-Bezug.
 https://www.cbd.int/conferences/2026
 
 Verwendung:
-Offizielle Konferenzseite zu COP17, CP-MOP12 und NP-MOP6.
+Offizielle Konferenzseite zu COP17, CP-MOP12 und NP-MOP6 mit den dort angenommenen Beschlüssen.
 
 Hinweis:
-Am Prüfdatum 22.10.2026 läuft die Konferenz noch. Ergebnisse zur praktischen Umsetzung des DSI-Mechanismus und des Cali Fund sind nach dem 30.10.2026 erneut zu prüfen.
+Die Konferenz ist abgeschlossen. Zum Cali Fund wurden vor allem organisatorische Schritte beschlossen, darunter ein Lenkungsausschuss; wesentliche Entscheidungen wurden auf COP18 vertagt. Konkrete Beschlusstexte vor Verwendung auf der CBD-Seite prüfen.
 
-Priorität: Sehr hoch für Aktualitätsmonitoring.
+Priorität: Hoch für Aktualitätsmonitoring.
 
 ---
 
@@ -1243,7 +1257,9 @@ Bei jeder Aktualisierung sind zu dokumentieren:
 ## Prüfstand
 
 Diese Datei wurde am 22.10.2026 auf die oben genannten dynamischen Quellen
-abgeglichen. Die Erreichbarkeit externer Webseiten und spätere
+abgeglichen. Am 23.11.2026 wurden gezielt die Einträge zur EU-Dual-Use-Liste,
+zu COP17/Cali Fund, zu Russland-Sanktionen und zur BIS-Affiliates-Rule
+aktualisiert. Die Erreichbarkeit externer Webseiten und spätere
 Rechtsänderungen sind weiterhin anlassbezogen zu prüfen.
 
 ---
@@ -1353,12 +1369,42 @@ Erläuternder PDF-Verweis; Versionsstand prüfen, kein aktuelles Listenscreening
 
 ---
 
+## Federal Register – Aussetzung der BIS-Affiliates-Rule (50-%-Regel)
+
+https://www.federalregister.gov/d/2025-19846
+
+Verwendung:
+Final Rule vom 12.11.2025 zur einjährigen Aussetzung der Erstreckung von Entity-List- und MEU-Beschränkungen auf mehrheitlich gehaltene Tochtergesellschaften gelisteter Einrichtungen.
+
+---
+
+## Federal Register – Verlängerung der Aussetzung der BIS-Affiliates-Rule
+
+https://www.federalregister.gov/d/2026-22793
+
+Verwendung:
+Final Rule vom November 2026; Aussetzung verlängert bis 10.01.2027.
+
+Hinweis:
+Stand ab 11.01.2027 vor Verwendung gesondert prüfen. Kein aktuelles Screening.
+
+---
+
 ## BIS – Advanced Computing, im Bestand verwendeter Detailverweis
 
 https://www.bis.gov/node/18210
 
 Verwendung:
 Ergänzender BIS-Verweis zu Advanced Computing aus den US-Grundlagen; aktueller Inhalt und Erreichbarkeit sind nicht durch den redaktionellen Abgleich bestätigt.
+
+---
+
+## Rat der EU – Zeitleiste der Russland-Sanktionen als Einstieg für neuere Maßnahmen
+
+https://www.consilium.europa.eu/en/policies/sanctions-against-russia/timeline-packages-sanctions-since-february-2022/
+
+Verwendung:
+Einstieg für Maßnahmen nach dem 12.10.2026, etwa die Listungen vom 16.11.2026 im Finanz- und Energiesektor; für konkrete Rechtsfolgen gelten die verlinkten Rechtsakte.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 id: "KF-03h"
 title: "US-(Re-)Exportkontrollrecht: Red Flags und Hochschulszenarien"
-version: "1.1-public.2"
+version: "1.1-public.3"
 status: "draft"
 last_reviewed: "2026-10-22"
 review_cycle: null
@@ -17,6 +17,7 @@ binding: "Orientierung; keine abschließende Rechtsprüfung."
 
 <!-- SPDX-License-Identifier: Apache-2.0; Public adaptation 2026-10-22; source version 1.1; editorial adaptation, not a new legal review. -->
 <!-- Editorial revision 2026-10-26: researcher-role, response-rule or source-register consistency; no new legal review; last_reviewed retained. -->
+<!-- Content addition 2026-11-23: section 3.4 ownership indicator; scenario 5 EU Annex I check (3A501a16/4A507); last_reviewed retained; to be confirmed by the responsible reviewer. -->
 
 # KF-03h – US-(Re-)Exportkontrollrecht: Red Flags und Hochschulszenarien
 
@@ -285,7 +286,7 @@ Risikoindikatoren:
 - Halbleiterfertigung, EDA, Foundry,
 - Quanten, Sensorik, Laser, Luft-/Raumfahrt,
 - Militärnähe, military-civil fusion,
-- Entity List/MEU/UVL-Bezug,
+- Entity List/MEU/UVL-Bezug, auch über Mutter- oder Beteiligungsgesellschaften,
 - US-origin Technologie/Software/Equipment,
 - Cloud-/IaaS-Nutzung.
 
@@ -383,6 +384,7 @@ Bot-Reaktion:
 - Welche Chips/Cloud/Provider?
 - Subject to EAR?
 - ECCN 3A090/4A090 oder verwandte Klassifikationen möglich?
+- Werden Chips, Rechner oder Baugruppen physisch aus der EU weitergegeben? Dann seit 20.11.2026 auch EU-Seite prüfen (Anhang I, insbesondere 3A501a16 und 4A507).
 - Partner/ultimate parent in Country Group D:5/Macau?
 - Military-intelligence/WMD-Endverwendung ausgeschlossen?
 - Listenstatus?

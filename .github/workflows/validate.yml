@@ -15,8 +15,8 @@ jobs:
     env:
       PYTHONUTF8: "1"
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.11"
           cache: pip
@@ -33,7 +33,7 @@ jobs:
       - name: Package public source only
         run: python scripts/package_release.py --out dist/ki-companion-exportkontrolle-source.zip
       - name: Retain public source archive
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ki-companion-exportkontrolle-source-${{ matrix.os }}
           path: dist/ki-companion-exportkontrolle-source.zip

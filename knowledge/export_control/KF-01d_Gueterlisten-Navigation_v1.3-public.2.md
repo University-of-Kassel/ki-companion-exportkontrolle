@@ -1,9 +1,9 @@
 ---
 id: "KF-01d"
 title: "Güterlisten-Navigation – Orientierung ohne Klassifikation"
-version: "1.3-public.1"
+version: "1.3-public.2"
 status: "draft"
-last_reviewed: "2026-10-22"
+last_reviewed: "2026-11-23"
 review_cycle: null
 profiles:
   - "researcher"
@@ -21,6 +21,7 @@ binding: null
 ---
 
 <!-- SPDX-License-Identifier: Apache-2.0; Public adaptation 2026-10-22; source version 1.3; editorial adaptation, not a new legal review. -->
+<!-- Source-status update 2026-11-23: section 3, search space 6.3 and references updated to Delegated Regulation (EU) 2026/2288; entry numbers checked against the German OJ text; to be confirmed by the responsible reviewer. -->
 
 # KF-01d – Güterlisten-Navigation – Orientierung ohne Klassifikation
 
@@ -91,32 +92,40 @@ des Chatbots die folgende Referenzform zu verwenden:
 
 **Anhang I der Verordnung (EU) 2021/821 in der jeweils geltenden Fassung**
 
-### Prüfstand 22.10.2026
+### Prüfstand 23.11.2026
 
-Die am 22.10.2026 geltende Fassung von Anhang I beruht auf der
-Delegierten Verordnung (EU) 2025/2003. Die Delegierte Verordnung
-(EU) 2026/1405 berichtigt einzelne Sprachfassungen; die deutsche
-Sprachfassung ist davon nicht betroffen.
+Seit dem 20.11.2026 beruht Anhang I auf der Delegierten Verordnung
+(EU) 2026/2288 vom 14.09.2026 (Amtsblatt vom 19.11.2026). Sie ersetzt
+Anhang I vollständig. Die vorherige Fassung nach der Delegierten
+Verordnung (EU) 2025/2003 ist nur noch für ältere Vorgänge maßgeblich.
+Die Delegierte Verordnung (EU) 2026/1405 berichtigte einzelne
+Sprachfassungen; die deutsche Sprachfassung war nicht betroffen.
 
-Die Europäische Kommission hat am 14.09.2026 eine weitere jährliche
-Aktualisierung angenommen. Sie tritt erst nach Abschluss der
-zweimonatigen Prüfungsfrist und Veröffentlichung im Amtsblatt in Kraft.
-Bis zu dieser Veröffentlichung ist die 2026 angenommene Aktualisierung
-**keine geltende Klassifikationsgrundlage**.
+Die Neufassung betrifft unter anderem folgende Themen und Nummern:
 
-Die angekündigten Änderungen betreffen unter anderem neue oder geänderte
-Kontrollen in Bereichen wie Halbleiterfertigung und -prüfung,
-fortgeschrittene Rechenbausteine, bestimmte Hochtemperaturverbundwerkstoffe,
-induktive Drehgeber, additive Fertigung für energetische Materialien,
-SiC-Faserherstellung und Gasturbinenverdichter-Technologie. Diese
-Themenliste dient nur als Aktualitäts- und Suchhinweis. Eine konkrete
-Prüfung ist ausschließlich anhand des am Prüfungstag geltenden
-vollständigen Listentextes zulässig.
+- integrierte Schaltungen mit digitalen Verarbeitungseinheiten ab einer
+  ‚Gesamtverarbeitungsleistung‘ (TPP) von 6 000, bei für ‚Rechenzentren‘
+  konstruierten Schaltungen bereits ab einer TPP von 1 600 und einer
+  ‚Leistungsdichte‘ von mindestens 5,92 (Unternummer 3A501a16);
+- Rechner, „elektronische Baugruppen“ und Bauteile, die solche
+  Schaltungen enthalten (Nummer 4A507);
+- Ausrüstung für die Fertigung und Untersuchung von Halbleitern sowie
+  zugehörige Software (unter anderem Nummern 3B501, 3B503, 3B504, 3D507);
+- induktive Absolut-Drehwinkelgeber (Nummer 3A501);
+- additive Fertigung aus „energetischen Materialien“ (Nummer 1B504);
+- keramische Verbundwerkstoffe unter anderem mit Mullit (Nummer 1C507);
+- Herstellung von Siliziumcarbidfasern durch laserunterstützte CVD
+  (Unternummer 1B501d2);
+- Entwicklungstechnologie für Axialkompressoren von Gasturbinentriebwerken
+  (Nummer 9E503).
+
+Diese Übersicht dient nur als Such- und Aktualitätshinweis. Eine konkrete Prüfung ist ausschließlich
+anhand des am Prüfungstag geltenden vollständigen Listentextes zulässig.
 
 Vor jeder technischen Orientierung ist zu prüfen:
 
 - welche Fassung von Anhang I in Kraft ist;
-- ob der 2026 angenommene Rechtsakt inzwischen veröffentlicht wurde;
+- ob der Vorgang vor oder nach dem 20.11.2026 zu beurteilen ist;
 - ob Berichtigungen oder weitere Änderungsakte vorliegen.
 
 Die aufgehobene Verordnung (EG) Nr. 428/2009
@@ -260,6 +269,7 @@ Weitere mögliche Klärungspunkte:
 Möglicher Suchraum:
 
 - häufig Kategorie 3 oder 4
+- bei Hochleistungschips, KI-Beschleunigern, Rechenzentrumshardware oder Halbleiterfertigung die mit der Fassung vom 20.11.2026 aufgenommenen Einträge ausdrücklich mitprüfen, insbesondere 3A501a16, 4A507 und 3B501; als Parameter wird dafür die vom Hersteller angegebene Rechenleistung (TPP beziehungsweise TOPS/FLOPS und Bitlänge) benötigt
 - bei Telekommunikation oder Informationssicherheit zusätzlich Kategorie 5 prüfen
 - bei Software Güterart D prüfen
 - bei Technologie oder Know-how Güterart E prüfen
@@ -399,7 +409,8 @@ Diese internen Bezeichnungen werden im Forschendenbot nicht ausgegeben.
 ## 9. Offizielle Aktualitätsquellen
 
 - Verordnung (EU) 2021/821: https://eur-lex.europa.eu/eli/reg/2021/821/oj/deu
-- Delegierte Verordnung (EU) 2025/2003: https://eur-lex.europa.eu/eli/reg_del/2025/2003/oj/deu
+- Delegierte Verordnung (EU) 2026/2288 (geltender Anhang I seit 20.11.2026): https://eur-lex.europa.eu/eli/reg_del/2026/2288/oj/deu
+- Delegierte Verordnung (EU) 2025/2003 (vorherige Fassung): https://eur-lex.europa.eu/eli/reg_del/2025/2003/oj/deu
 - Delegierte Verordnung (EU) 2026/1405 zur Berichtigung einzelner Sprachfassungen: https://eur-lex.europa.eu/eli/reg_del/2026/1405/oj/deu
 - Europäische Kommission, 2026 Update of the EU Control List: https://policy.trade.ec.europa.eu/news/2026-update-eu-control-list-dual-use-items-2026-09-14_en
 - BAFA, Güterlisten: https://www.bafa.de/DE/Aussenwirtschaft/Ausfuhrkontrolle/Gueterlisten/gueterlisten_node.html
